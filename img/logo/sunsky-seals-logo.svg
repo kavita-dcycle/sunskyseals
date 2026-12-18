@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48">
+  <defs><linearGradient id="g" x1="0" y1="16" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3B90FF"/><stop offset="1" stop-color="#0A55E0"/></linearGradient></defs>
+  <path d="M15 18v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#0B2A5B" stroke-width="4.6" stroke-linecap="round"/>
+  <rect x="5" y="16" width="38" height="28" rx="9" fill="url(#g)"/>
+  <path d="M17 38a7 7 0 0 1 14 0z" fill="#fff"/>
+  <g stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M11 38h26"/><path d="M24 28v-3M16.9 30.9l-2.1-2.1M31.1 30.9l2.1-2.1M14.6 34.6l-2.8-1"/><path d="M33.4 34.6l2.8-1"/></g>
+  <text x="56" y="35" font-family="Geist, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.6" fill="#0E1116">SUNSKY <tspan fill="#0A6CFF">SEALS</tspan></text>
+</svg>
